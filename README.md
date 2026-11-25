@@ -1,3 +1,5 @@
+> **Fork note:** This is ZevroGD's fork of [horizon-rust/horizon](https://github.com/horizon-rust/horizon), maintained for integrated-GPU fix work and custom builds. The website, download button, badges, and documentation links below refer to the upstream Horizon project, not automatically to builds from this fork. Use this repository's Actions and Releases for fork-specific artifacts.
+
 <p align="center">
   <img src="docs/media/banner.webp" alt="Horizon: the game you know, rebuilt in Rust" width="100%">
 </p>
